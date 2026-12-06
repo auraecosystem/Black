@@ -13,6 +13,9 @@
 
 <!-- Changes that affect Black's stable style -->
 
+- Fix unparseable output for an annotated assignment whose target starts with a
+  parenthesized target, such as `((obj).attr): int = 5` and `((obj)[0]): int` (#5813)
+
 ### Preview style
 
 <!-- Changes that affect Black's preview style -->
