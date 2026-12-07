@@ -13,6 +13,10 @@
 
 <!-- Changes that affect Black's stable style -->
 
+- Fix `--line-ranges` miscalculating line numbers when files contain non-newline
+  separators (such as form feeds or Unicode line/paragraph separators), and when
+  `format_str` is called with `lines` on CR-only (`\r`) input (#5773)
+
 ### Preview style
 
 <!-- Changes that affect Black's preview style -->
