@@ -19,6 +19,9 @@
 
 - Don't wrap long dictionary values in parentheses if it introduces another level of
   splitting (#5817)
+- Only hug the outermost pair of brackets with the call parentheses in the
+  `hug_parens_with_braces_and_square_brackets` preview style, instead of hugging every
+  nested bracket recursively (#5804)
 
 ### Configuration
 
