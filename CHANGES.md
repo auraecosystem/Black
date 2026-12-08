@@ -13,6 +13,9 @@
 
 <!-- Changes that affect Black's stable style -->
 
+- Fix `--line-ranges` producing invalid code for an `async with` or `async for`
+  statement whose header has `# fmt: skip` on an opening bracket (#5829)
+
 ### Preview style
 
 <!-- Changes that affect Black's preview style -->
